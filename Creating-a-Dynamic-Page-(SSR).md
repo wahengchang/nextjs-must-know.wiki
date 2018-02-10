@@ -1,6 +1,6 @@
 
 
-1- Creating a component with `getInitialProps()` static function 
+## 1- Creating a component with `getInitialProps()` static function 
 under directary `./pages/dynamic.js`
 
 `getInitialProps`, is the magic, which is an async static method. It can asynchronously fetch anything that resolves to a JavaScript plain Object, which populates props.
@@ -8,5 +8,5 @@ under directary `./pages/dynamic.js`
 ![image](https://user-images.githubusercontent.com/5538753/36058428-9ea09dd0-0e5a-11e8-8726-c8cfdd709731.png)
 
 
-2- Open browser
+## 2- Open browser
 ![image](https://user-images.githubusercontent.com/5538753/36058438-d84777ac-0e5a-11e8-9845-4efa63fcd6c1.png)
