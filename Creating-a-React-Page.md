@@ -13,7 +13,7 @@ under directory `./page/index`
 ![image](https://user-images.githubusercontent.com/5538753/36058317-df394980-0e57-11e8-9fa4-9c5dd878c564.png)
 
 ## 4- Run the script
-
+open browser `localhost:3000/`
 ```
 $ npm run dev
 ```
