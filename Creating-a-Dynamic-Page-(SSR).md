@@ -9,5 +9,5 @@ under directary `./pages/dynamic.js`
 
 
 ## 2- Open browser
-22302 is a dynamic number, fetched from github.com
+22302 is dynamically fetched from github.com
 ![image](https://user-images.githubusercontent.com/5538753/36058438-d84777ac-0e5a-11e8-9845-4efa63fcd6c1.png)
