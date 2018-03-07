@@ -6,6 +6,15 @@ $ npm install --save next react react-dom
 ```
 
 ## 2- Addding script ing `package.json`
+```js
+{
+  "scripts": {
+    "dev": "next",
+    "build": "next build",
+    "start": "next start"
+  }
+}
+```
 ![image](https://user-images.githubusercontent.com/5538753/36058324-0324c176-0e58-11e8-9eed-7b05465463a7.png)
 
 ## 3- Creating React component
